@@ -476,6 +476,12 @@
    "root": "36f784fe3ab5462720112c3a6be6b4587a2790ba0feff8b094e6c18997b94ba3",
    "count": 1,
    "file": "/ledger/cp/2026-12-12.json"
+  },
+  {
+   "date": "2026-12-13",
+   "root": "28ad5ac41d4c686d9ccdafbc6f74b1819d3833daaafa89845c9b404f3bea4847",
+   "count": 5,
+   "file": "/ledger/cp/2026-12-13.json"
   }
  ]
 }
