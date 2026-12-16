@@ -1,0 +1,19 @@
+{
+ "checkpoint": {
+  "version": 1,
+  "log": "rights.mazufa.com/ledger",
+  "date": "2026-12-15",
+  "count": 1,
+  "first_seq": 268,
+  "last_seq": 268,
+  "root": "657ee6249fccd21a3917be41e9afbe5a20b3094309e124002338dba97fbf5102",
+  "chain_head": "0c691a8ee99914e14927eecc3516d95377a11265436351ff3d2425c992569538",
+  "chain_size": 268,
+  "prev_checkpoint_sha256": "fd12f6c10887fc351fb6c1bf81848415b7bdcbce33c690a13f96cf3a51ca47ed",
+  "key_id": "6c37a63f27e5eca6",
+  "created_at": "2026-12-16T00:41:00.014Z"
+ },
+ "signature": "JM/uZFHBdbC2hNwzQxr0I3uOrwl1b1uW4fKxDmYiah8iZqg2X721JWsksnG7V05Np1An7jwg1pM/cYxQO53BCg==",
+ "signed_bytes": "canonical JSON of checkpoint (keys sorted)",
+ "algorithm": "Ed25519"
+}
