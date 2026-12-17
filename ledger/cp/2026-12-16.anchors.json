@@ -1,0 +1,84 @@
+{
+ "sha256": "6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300",
+ "tsa": [
+  {
+   "tsa": "timestamp.sectigo.com/qualified",
+   "ok": true,
+   "at": "2026-12-17T00:32:48.715Z",
+   "http": 200,
+   "responseBinding": "imprint_and_nonce",
+   "failure": "",
+   "tsrSha256": "3c7022b18ed7d756bfd244f1cb3d8be652ea09857d26e0d6dd078c5a82dadba2",
+   "file": "/opt/mazufa-rights/data/ledger/checkpoints/2026-12-16.h-6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300-timestamp-sectigo-com-qualified-fcc7de6835fd.tsr",
+   "hash": "6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300"
+  },
+  {
+   "tsa": "timestamp.digicert.com",
+   "ok": true,
+   "at": "2026-12-17T00:32:49.059Z",
+   "http": 200,
+   "responseBinding": "imprint_and_nonce",
+   "failure": "",
+   "tsrSha256": "1123c1e009cb4aee1304a4826c77f8ad9986e645b7092b68d375d3d1f86451d9",
+   "file": "/opt/mazufa-rights/data/ledger/checkpoints/2026-12-16.h-6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300-timestamp-digicert-com-9a44be2d0f49.tsr",
+   "hash": "6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300"
+  },
+  {
+   "tsa": "freetsa.org",
+   "ok": true,
+   "at": "2026-12-17T00:32:49.723Z",
+   "http": 200,
+   "responseBinding": "imprint_and_nonce",
+   "failure": "",
+   "tsrSha256": "9eab615c51c7ea3ba18ad37e746d4e89d4dec9cfaa3e9cb916a0781cc9b72760",
+   "file": "/opt/mazufa-rights/data/ledger/checkpoints/2026-12-16.h-6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300-freetsa-org-f744cd394e38.tsr",
+   "hash": "6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300"
+  }
+ ],
+ "ots": [
+  {
+   "calendar": "a.pool.opentimestamps.org",
+   "ok": true,
+   "at": "2026-12-17T00:32:51.259Z",
+   "file": "/opt/mazufa-rights/data/ledger/checkpoints/2026-12-16.h-6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300-a-pool-opentimestamps-org-a78d7aaa2fbd.ots",
+   "hash": "6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300"
+  },
+  {
+   "calendar": "b.pool.opentimestamps.org",
+   "ok": true,
+   "at": "2026-12-17T00:32:52.497Z",
+   "file": "/opt/mazufa-rights/data/ledger/checkpoints/2026-12-16.h-6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300-b-pool-opentimestamps-org-0b19de9c491b.ots",
+   "hash": "6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300"
+  },
+  {
+   "calendar": "a.pool.eternitywall.com",
+   "ok": true,
+   "at": "2026-12-17T00:32:52.695Z",
+   "file": "/opt/mazufa-rights/data/ledger/checkpoints/2026-12-16.h-6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300-a-pool-eternitywall-com-f3e97b1a83c6.ots",
+   "hash": "6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300"
+  },
+  {
+   "calendar": "ots.btc.catallaxy.com",
+   "ok": true,
+   "at": "2026-12-17T00:32:53.960Z",
+   "file": "/opt/mazufa-rights/data/ledger/checkpoints/2026-12-16.h-6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300-ots-btc-catallaxy-com-97f18f958e94.ots",
+   "hash": "6495ac2c4eaf5643609324f8309dc3176d332b7adbd79371cdf5dc5510ebc300"
+  }
+ ],
+ "archive": [
+  {
+   "archive": "web.archive.org",
+   "url": "https://rights.mazufa.com/ledger/cp/2026-12-16.json",
+   "http": 302,
+   "ok": true,
+   "at": "2026-12-17T00:33:00.669Z"
+  },
+  {
+   "archive": "web.archive.org",
+   "url": "https://rights.mazufa.com/ledger/checkpoints.json",
+   "http": 302,
+   "ok": true,
+   "at": "2026-12-17T00:33:07.137Z"
+  }
+ ]
+}
