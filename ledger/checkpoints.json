@@ -500,6 +500,12 @@
    "root": "d1513d62b59c6cb39c1389d8bde7c6d2d08290aa0c3953f26e166c59f9576f70",
    "count": 5,
    "file": "/ledger/cp/2026-12-16.json"
+  },
+  {
+   "date": "2026-12-17",
+   "root": "2508a10a1ecad333eb0d9822bfc9aefc151538bbcd9b12a9ceb469e92e16c666",
+   "count": 8,
+   "file": "/ledger/cp/2026-12-17.json"
   }
  ]
 }
